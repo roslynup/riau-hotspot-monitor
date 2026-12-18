@@ -16,7 +16,7 @@
             <meta name="viewport" content="width=device-width,
                 initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
             <style>
-                #map_4a31dd49cdd99b438c0c65436f7c9eee {
+                #map_604a0da5a7ed6b3dc14867114f3bfd56 {
                     position: relative;
                     width: 100.0vw;
                     height: 100.0vh;
@@ -262,14 +262,14 @@
 <body>
     
     
-            <div class="folium-map" id="map_4a31dd49cdd99b438c0c65436f7c9eee" ></div>
+            <div class="folium-map" id="map_604a0da5a7ed6b3dc14867114f3bfd56" ></div>
         
 </body>
 <script>
     
     
-            var map_4a31dd49cdd99b438c0c65436f7c9eee = L.map(
-                "map_4a31dd49cdd99b438c0c65436f7c9eee",
+            var map_604a0da5a7ed6b3dc14867114f3bfd56 = L.map(
+                "map_604a0da5a7ed6b3dc14867114f3bfd56",
                 {
                     center: [0.5, 101.8],
                     crs: L.CRS.EPSG3857,
@@ -282,13 +282,13 @@
 
                 }
             );
-            L.control.scale().addTo(map_4a31dd49cdd99b438c0c65436f7c9eee);
+            L.control.scale().addTo(map_604a0da5a7ed6b3dc14867114f3bfd56);
 
             
 
         
     
-            var tile_layer_6b7ce619ff4446eca8c021d05565e862 = L.tileLayer(
+            var tile_layer_f64aa25b20cf99f77112b3104e545b7f = L.tileLayer(
                 "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
                 {
   "minZoom": 0,
@@ -305,10 +305,10 @@
             );
         
     
-            tile_layer_6b7ce619ff4446eca8c021d05565e862.addTo(map_4a31dd49cdd99b438c0c65436f7c9eee);
+            tile_layer_f64aa25b20cf99f77112b3104e545b7f.addTo(map_604a0da5a7ed6b3dc14867114f3bfd56);
         
     
-            var tile_layer_ad6635bbdc7c3009dc23ea5364b9184f = L.tileLayer(
+            var tile_layer_d381c6e50412d1971b2ca62408d5da3f = L.tileLayer(
                 "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
                 {
   "minZoom": 0,
@@ -325,7 +325,7 @@
             );
         
     
-            var tile_layer_92e1404e88c7d673ae4703c744805b3f = L.tileLayer(
+            var tile_layer_6fd4170bcbc64c58beee7ffc3512d2df = L.tileLayer(
                 "https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless-2023_3857/default/GoogleMapsCompatible/{z}/{y}/{x}.jpg",
                 {
   "minZoom": 0,
@@ -342,7 +342,7 @@
             );
         
     
-            var tile_layer_d777ace9c3218ae90e39228e9faa3665 = L.tileLayer(
+            var tile_layer_ab529712273e031de513778b82a61433 = L.tileLayer(
                 "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/VIIRS_SNPP_CorrectedReflectance_TrueColor/default/2026-12-16/GoogleMapsCompatible_Level9/{z}/{y}/{x}.jpg",
                 {
   "minZoom": 0,
@@ -359,19 +359,19 @@
             );
         
     
-            var feature_group_f23dd51ce62ee4dd3c7db6d90e69659c = L.featureGroup(
+            var feature_group_29753aca1529d31a0cd9bb73a0c2f168 = L.featureGroup(
                 {
 }
             );
         
     
-            var rectangle_f29986ff2acda9fcc3e393bc7cce8cdf = L.rectangle(
+            var rectangle_629c8454829143fecae39aa4cc276bde = L.rectangle(
                 [[-1.2, 100.0], [2.9, 104.0]],
                 {"bubblingMouseEvents": true, "color": "#e8ecf3", "dashArray": "5 4", "dashOffset": null, "fill": false, "fillColor": "#e8ecf3", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 1.5}
-            ).addTo(feature_group_f23dd51ce62ee4dd3c7db6d90e69659c);
+            ).addTo(feature_group_29753aca1529d31a0cd9bb73a0c2f168);
         
     
-            rectangle_f29986ff2acda9fcc3e393bc7cce8cdf.bindTooltip(
+            rectangle_629c8454829143fecae39aa4cc276bde.bindTooltip(
                 `<div>
                      Monitoring area (bounding box)
                  </div>`,
@@ -381,11 +381,11 @@
             );
         
     
-            feature_group_f23dd51ce62ee4dd3c7db6d90e69659c.addTo(map_4a31dd49cdd99b438c0c65436f7c9eee);
+            feature_group_29753aca1529d31a0cd9bb73a0c2f168.addTo(map_604a0da5a7ed6b3dc14867114f3bfd56);
         
     
-            var heat_map_aca0d481c03fe5e767280528fadf9811 = L.heatLayer(
-                [[-0.4896, 103.1917], [2.73837, 102.39351], [0.44157, 101.89175], [0.78901, 101.38862], [0.84549, 101.39181], [2.2637, 102.12881], [1.67164, 101.47706], [0.84832, 101.39169], [2.53455, 101.81339], [2.53396, 101.81711], [2.53304, 101.81655], [1.67384, 101.47335], [2.30806, 103.95142], [2.74158, 102.39173], [1.68193, 100.80522], [2.26321, 102.12745], [2.26604, 102.12666], [1.67276, 101.47609], [-1.02191, 103.35976], [1.37198, 101.22604], [-1.14748, 101.74068], [-1.02374, 103.36051], [0.84619, 101.39264], [2.73889, 102.39249], [2.73986, 102.39332]],
+            var heat_map_560e5681811eb5a98efa1370a3899e38 = L.heatLayer(
+                [[1.67384, 101.47335], [2.30806, 103.95142], [1.68193, 100.80522], [2.74158, 102.39173], [2.26321, 102.12745], [2.26604, 102.12666], [1.67276, 101.47609], [-1.02191, 103.35976], [-1.14748, 101.74068], [-1.02374, 103.36051], [0.84619, 101.39264], [1.37198, 101.22604], [2.73889, 102.39249], [2.73986, 102.39332]],
                 {
   "minOpacity": 0.5,
   "maxZoom": 18,
@@ -395,402 +395,39 @@
             );
         
     
-            heat_map_aca0d481c03fe5e767280528fadf9811.addTo(map_4a31dd49cdd99b438c0c65436f7c9eee);
+            heat_map_560e5681811eb5a98efa1370a3899e38.addTo(map_604a0da5a7ed6b3dc14867114f3bfd56);
         
     
-            var marker_cluster_c986d7342ea2fcdb797d2103a879a213 = L.markerClusterGroup(
+            var marker_cluster_a3a4f888d3fb5229bd79a13bfadf4d2b = L.markerClusterGroup(
                 {
 }
             );
         
     
-            var circle_marker_982d2e3a4b817ca9e04a3a83b7336d1f = L.circleMarker(
-                [-0.4896, 103.1917],
-                {"bubblingMouseEvents": true, "color": "#ff9f0a", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff9f0a", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 1}
-            ).addTo(marker_cluster_c986d7342ea2fcdb797d2103a879a213);
-        
-    
-        var popup_052729772802ea247b725b785162a06e = L.popup({
-  "maxWidth": 280,
-});
-
-        
-            
-                var html_3287899ecc07ddb155ddd474d7399ed8 = $(`<div id="html_3287899ecc07ddb155ddd474d7399ed8" style="width: 100.0%; height: 100.0%;"><div style='font:13px system-ui,sans-serif;line-height:1.5'><b>Hotspot</b><br>Location: -0.48960, 103.19170<br>Detected: 13 Dec 2026, 13:37 WIB (UTC+7)<br>Confidence: Medium<br>Fire intensity (MW): 4.1<br><a href="https://www.google.com/maps/search/?api=1&query=-0.48960,103.19170" target="_blank" rel="noopener">Open in Google Maps</a></div></div>`)[0];
-                popup_052729772802ea247b725b785162a06e.setContent(html_3287899ecc07ddb155ddd474d7399ed8);
-            
-        
-
-        circle_marker_982d2e3a4b817ca9e04a3a83b7336d1f.bindPopup(popup_052729772802ea247b725b785162a06e)
-        ;
-
-        
-    
-    
-            circle_marker_982d2e3a4b817ca9e04a3a83b7336d1f.bindTooltip(
-                `<div>
-                     13 Dec 13:37 WIB · Medium confidence
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-            var circle_marker_cb7ad61cf7420f7f21aed001d75c36ff = L.circleMarker(
-                [2.73837, 102.39351],
-                {"bubblingMouseEvents": true, "color": "#ff9f0a", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff9f0a", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 1}
-            ).addTo(marker_cluster_c986d7342ea2fcdb797d2103a879a213);
-        
-    
-        var popup_20d6a7dc4dcb87a3a8c1c47fae50c317 = L.popup({
-  "maxWidth": 280,
-});
-
-        
-            
-                var html_c2b93345330dc8edd65c2ca356c22e23 = $(`<div id="html_c2b93345330dc8edd65c2ca356c22e23" style="width: 100.0%; height: 100.0%;"><div style='font:13px system-ui,sans-serif;line-height:1.5'><b>Hotspot</b><br>Location: 2.73837, 102.39351<br>Detected: 14 Dec 2026, 01:34 WIB (UTC+7)<br>Confidence: Medium<br>Fire intensity (MW): 1.2<br><a href="https://www.google.com/maps/search/?api=1&query=2.73837,102.39351" target="_blank" rel="noopener">Open in Google Maps</a></div></div>`)[0];
-                popup_20d6a7dc4dcb87a3a8c1c47fae50c317.setContent(html_c2b93345330dc8edd65c2ca356c22e23);
-            
-        
-
-        circle_marker_cb7ad61cf7420f7f21aed001d75c36ff.bindPopup(popup_20d6a7dc4dcb87a3a8c1c47fae50c317)
-        ;
-
-        
-    
-    
-            circle_marker_cb7ad61cf7420f7f21aed001d75c36ff.bindTooltip(
-                `<div>
-                     14 Dec 01:34 WIB · Medium confidence
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-            var circle_marker_f85cc739f8f35b6bb39534e668ff1f32 = L.circleMarker(
-                [0.44157, 101.89175],
-                {"bubblingMouseEvents": true, "color": "#ff9f0a", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff9f0a", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 1}
-            ).addTo(marker_cluster_c986d7342ea2fcdb797d2103a879a213);
-        
-    
-        var popup_c6f01b0e003d59306f34019c3a958f95 = L.popup({
-  "maxWidth": 280,
-});
-
-        
-            
-                var html_9de13c96ea3ec4fa65d8262d58b6e5f1 = $(`<div id="html_9de13c96ea3ec4fa65d8262d58b6e5f1" style="width: 100.0%; height: 100.0%;"><div style='font:13px system-ui,sans-serif;line-height:1.5'><b>Hotspot</b><br>Location: 0.44157, 101.89175<br>Detected: 14 Dec 2026, 01:36 WIB (UTC+7)<br>Confidence: Medium<br>Fire intensity (MW): 1.1<br><a href="https://www.google.com/maps/search/?api=1&query=0.44157,101.89175" target="_blank" rel="noopener">Open in Google Maps</a></div></div>`)[0];
-                popup_c6f01b0e003d59306f34019c3a958f95.setContent(html_9de13c96ea3ec4fa65d8262d58b6e5f1);
-            
-        
-
-        circle_marker_f85cc739f8f35b6bb39534e668ff1f32.bindPopup(popup_c6f01b0e003d59306f34019c3a958f95)
-        ;
-
-        
-    
-    
-            circle_marker_f85cc739f8f35b6bb39534e668ff1f32.bindTooltip(
-                `<div>
-                     14 Dec 01:36 WIB · Medium confidence
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-            var circle_marker_11261369b30ba61b33ef4b1814f6a9e8 = L.circleMarker(
-                [0.78901, 101.38862],
-                {"bubblingMouseEvents": true, "color": "#ff9f0a", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff9f0a", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 1}
-            ).addTo(marker_cluster_c986d7342ea2fcdb797d2103a879a213);
-        
-    
-        var popup_bc8cbab0d6d37f47145f08cf7bd4ceba = L.popup({
-  "maxWidth": 280,
-});
-
-        
-            
-                var html_591da913e90f6474491a961111ebd8d7 = $(`<div id="html_591da913e90f6474491a961111ebd8d7" style="width: 100.0%; height: 100.0%;"><div style='font:13px system-ui,sans-serif;line-height:1.5'><b>Hotspot</b><br>Location: 0.78901, 101.38862<br>Detected: 14 Dec 2026, 01:36 WIB (UTC+7)<br>Confidence: Medium<br>Fire intensity (MW): 0.7<br><a href="https://www.google.com/maps/search/?api=1&query=0.78901,101.38862" target="_blank" rel="noopener">Open in Google Maps</a></div></div>`)[0];
-                popup_bc8cbab0d6d37f47145f08cf7bd4ceba.setContent(html_591da913e90f6474491a961111ebd8d7);
-            
-        
-
-        circle_marker_11261369b30ba61b33ef4b1814f6a9e8.bindPopup(popup_bc8cbab0d6d37f47145f08cf7bd4ceba)
-        ;
-
-        
-    
-    
-            circle_marker_11261369b30ba61b33ef4b1814f6a9e8.bindTooltip(
-                `<div>
-                     14 Dec 01:36 WIB · Medium confidence
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-            var circle_marker_82e368a8269d6d3342d69fc93ecaee68 = L.circleMarker(
-                [0.84549, 101.39181],
-                {"bubblingMouseEvents": true, "color": "#ff9f0a", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff9f0a", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 1}
-            ).addTo(marker_cluster_c986d7342ea2fcdb797d2103a879a213);
-        
-    
-        var popup_654db6bcb4a6432099b06f7230a99176 = L.popup({
-  "maxWidth": 280,
-});
-
-        
-            
-                var html_e48488b1c343890f9714bb4c38b80f9a = $(`<div id="html_e48488b1c343890f9714bb4c38b80f9a" style="width: 100.0%; height: 100.0%;"><div style='font:13px system-ui,sans-serif;line-height:1.5'><b>Hotspot</b><br>Location: 0.84549, 101.39181<br>Detected: 14 Dec 2026, 01:36 WIB (UTC+7)<br>Confidence: Medium<br>Fire intensity (MW): 0.6<br><a href="https://www.google.com/maps/search/?api=1&query=0.84549,101.39181" target="_blank" rel="noopener">Open in Google Maps</a></div></div>`)[0];
-                popup_654db6bcb4a6432099b06f7230a99176.setContent(html_e48488b1c343890f9714bb4c38b80f9a);
-            
-        
-
-        circle_marker_82e368a8269d6d3342d69fc93ecaee68.bindPopup(popup_654db6bcb4a6432099b06f7230a99176)
-        ;
-
-        
-    
-    
-            circle_marker_82e368a8269d6d3342d69fc93ecaee68.bindTooltip(
-                `<div>
-                     14 Dec 01:36 WIB · Medium confidence
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-            var circle_marker_a0f0d4d2650e02115f9c80c7c5ffd404 = L.circleMarker(
-                [2.2637, 102.12881],
-                {"bubblingMouseEvents": true, "color": "#ff9f0a", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff9f0a", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 1}
-            ).addTo(marker_cluster_c986d7342ea2fcdb797d2103a879a213);
-        
-    
-        var popup_b86096efe502b2083b7830c4ff2a46f1 = L.popup({
-  "maxWidth": 280,
-});
-
-        
-            
-                var html_2bea74d186df822ef4ada2c1814ce7c2 = $(`<div id="html_2bea74d186df822ef4ada2c1814ce7c2" style="width: 100.0%; height: 100.0%;"><div style='font:13px system-ui,sans-serif;line-height:1.5'><b>Hotspot</b><br>Location: 2.26370, 102.12881<br>Detected: 14 Dec 2026, 02:17 WIB (UTC+7)<br>Confidence: Medium<br>Fire intensity (MW): 1.9<br><a href="https://www.google.com/maps/search/?api=1&query=2.26370,102.12881" target="_blank" rel="noopener">Open in Google Maps</a></div></div>`)[0];
-                popup_b86096efe502b2083b7830c4ff2a46f1.setContent(html_2bea74d186df822ef4ada2c1814ce7c2);
-            
-        
-
-        circle_marker_a0f0d4d2650e02115f9c80c7c5ffd404.bindPopup(popup_b86096efe502b2083b7830c4ff2a46f1)
-        ;
-
-        
-    
-    
-            circle_marker_a0f0d4d2650e02115f9c80c7c5ffd404.bindTooltip(
-                `<div>
-                     14 Dec 02:17 WIB · Medium confidence
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-            var circle_marker_640406538006453237d912e4569ef2e5 = L.circleMarker(
-                [1.67164, 101.47706],
-                {"bubblingMouseEvents": true, "color": "#ff9f0a", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff9f0a", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 1}
-            ).addTo(marker_cluster_c986d7342ea2fcdb797d2103a879a213);
-        
-    
-        var popup_1c88ab75542929c85776773020473036 = L.popup({
-  "maxWidth": 280,
-});
-
-        
-            
-                var html_0e62fe70a84c2840c6d83b4101be0f6a = $(`<div id="html_0e62fe70a84c2840c6d83b4101be0f6a" style="width: 100.0%; height: 100.0%;"><div style='font:13px system-ui,sans-serif;line-height:1.5'><b>Hotspot</b><br>Location: 1.67164, 101.47706<br>Detected: 14 Dec 2026, 02:17 WIB (UTC+7)<br>Confidence: Medium<br>Fire intensity (MW): 2.2<br><a href="https://www.google.com/maps/search/?api=1&query=1.67164,101.47706" target="_blank" rel="noopener">Open in Google Maps</a></div></div>`)[0];
-                popup_1c88ab75542929c85776773020473036.setContent(html_0e62fe70a84c2840c6d83b4101be0f6a);
-            
-        
-
-        circle_marker_640406538006453237d912e4569ef2e5.bindPopup(popup_1c88ab75542929c85776773020473036)
-        ;
-
-        
-    
-    
-            circle_marker_640406538006453237d912e4569ef2e5.bindTooltip(
-                `<div>
-                     14 Dec 02:17 WIB · Medium confidence
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-            var circle_marker_6bb43b92ff942354016aa9026a761ca6 = L.circleMarker(
-                [0.84832, 101.39169],
-                {"bubblingMouseEvents": true, "color": "#ff9f0a", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff9f0a", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 1}
-            ).addTo(marker_cluster_c986d7342ea2fcdb797d2103a879a213);
-        
-    
-        var popup_444812e15eace8e98c9677d70c6f741d = L.popup({
-  "maxWidth": 280,
-});
-
-        
-            
-                var html_06a3402c61c4968b1e988f5bffc1a4dc = $(`<div id="html_06a3402c61c4968b1e988f5bffc1a4dc" style="width: 100.0%; height: 100.0%;"><div style='font:13px system-ui,sans-serif;line-height:1.5'><b>Hotspot</b><br>Location: 0.84832, 101.39169<br>Detected: 14 Dec 2026, 02:17 WIB (UTC+7)<br>Confidence: Medium<br>Fire intensity (MW): 1.1<br><a href="https://www.google.com/maps/search/?api=1&query=0.84832,101.39169" target="_blank" rel="noopener">Open in Google Maps</a></div></div>`)[0];
-                popup_444812e15eace8e98c9677d70c6f741d.setContent(html_06a3402c61c4968b1e988f5bffc1a4dc);
-            
-        
-
-        circle_marker_6bb43b92ff942354016aa9026a761ca6.bindPopup(popup_444812e15eace8e98c9677d70c6f741d)
-        ;
-
-        
-    
-    
-            circle_marker_6bb43b92ff942354016aa9026a761ca6.bindTooltip(
-                `<div>
-                     14 Dec 02:17 WIB · Medium confidence
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-            var circle_marker_6f6c272b7aa1e21acb8e24ec84dba5d5 = L.circleMarker(
-                [2.53455, 101.81339],
-                {"bubblingMouseEvents": true, "color": "#ff9f0a", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff9f0a", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 1}
-            ).addTo(marker_cluster_c986d7342ea2fcdb797d2103a879a213);
-        
-    
-        var popup_ae132ce09577ff4fbfe360e9488cfbe0 = L.popup({
-  "maxWidth": 280,
-});
-
-        
-            
-                var html_0a523903df481a582dff6c8dfe117412 = $(`<div id="html_0a523903df481a582dff6c8dfe117412" style="width: 100.0%; height: 100.0%;"><div style='font:13px system-ui,sans-serif;line-height:1.5'><b>Hotspot</b><br>Location: 2.53455, 101.81339<br>Detected: 14 Dec 2026, 02:19 WIB (UTC+7)<br>Confidence: Medium<br>Fire intensity (MW): 2.6<br><a href="https://www.google.com/maps/search/?api=1&query=2.53455,101.81339" target="_blank" rel="noopener">Open in Google Maps</a></div></div>`)[0];
-                popup_ae132ce09577ff4fbfe360e9488cfbe0.setContent(html_0a523903df481a582dff6c8dfe117412);
-            
-        
-
-        circle_marker_6f6c272b7aa1e21acb8e24ec84dba5d5.bindPopup(popup_ae132ce09577ff4fbfe360e9488cfbe0)
-        ;
-
-        
-    
-    
-            circle_marker_6f6c272b7aa1e21acb8e24ec84dba5d5.bindTooltip(
-                `<div>
-                     14 Dec 02:19 WIB · Medium confidence
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-            var circle_marker_dd4fb09fe877f23ce3fa990a656c1aac = L.circleMarker(
-                [2.53396, 101.81711],
-                {"bubblingMouseEvents": true, "color": "#ff9f0a", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff9f0a", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 1}
-            ).addTo(marker_cluster_c986d7342ea2fcdb797d2103a879a213);
-        
-    
-        var popup_99d78d550b7cbc2e95cb7e1a06ae234b = L.popup({
-  "maxWidth": 280,
-});
-
-        
-            
-                var html_e703ccfea326ac0bfce2b8b127945175 = $(`<div id="html_e703ccfea326ac0bfce2b8b127945175" style="width: 100.0%; height: 100.0%;"><div style='font:13px system-ui,sans-serif;line-height:1.5'><b>Hotspot</b><br>Location: 2.53396, 101.81711<br>Detected: 14 Dec 2026, 02:19 WIB (UTC+7)<br>Confidence: Medium<br>Fire intensity (MW): 2.3<br><a href="https://www.google.com/maps/search/?api=1&query=2.53396,101.81711" target="_blank" rel="noopener">Open in Google Maps</a></div></div>`)[0];
-                popup_99d78d550b7cbc2e95cb7e1a06ae234b.setContent(html_e703ccfea326ac0bfce2b8b127945175);
-            
-        
-
-        circle_marker_dd4fb09fe877f23ce3fa990a656c1aac.bindPopup(popup_99d78d550b7cbc2e95cb7e1a06ae234b)
-        ;
-
-        
-    
-    
-            circle_marker_dd4fb09fe877f23ce3fa990a656c1aac.bindTooltip(
-                `<div>
-                     14 Dec 02:19 WIB · Medium confidence
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-            var circle_marker_5f45cd8ae086aeae4d66c161bf8b74ce = L.circleMarker(
-                [2.53304, 101.81655],
-                {"bubblingMouseEvents": true, "color": "#ff9f0a", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff9f0a", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 1}
-            ).addTo(marker_cluster_c986d7342ea2fcdb797d2103a879a213);
-        
-    
-        var popup_0449d65fdc5daa4a5d5d750b27f3fcae = L.popup({
-  "maxWidth": 280,
-});
-
-        
-            
-                var html_add7d44a84d15f5f13bd3fa1d6862852 = $(`<div id="html_add7d44a84d15f5f13bd3fa1d6862852" style="width: 100.0%; height: 100.0%;"><div style='font:13px system-ui,sans-serif;line-height:1.5'><b>Hotspot</b><br>Location: 2.53304, 101.81655<br>Detected: 14 Dec 2026, 02:19 WIB (UTC+7)<br>Confidence: Medium<br>Fire intensity (MW): 1.9<br><a href="https://www.google.com/maps/search/?api=1&query=2.53304,101.81655" target="_blank" rel="noopener">Open in Google Maps</a></div></div>`)[0];
-                popup_0449d65fdc5daa4a5d5d750b27f3fcae.setContent(html_add7d44a84d15f5f13bd3fa1d6862852);
-            
-        
-
-        circle_marker_5f45cd8ae086aeae4d66c161bf8b74ce.bindPopup(popup_0449d65fdc5daa4a5d5d750b27f3fcae)
-        ;
-
-        
-    
-    
-            circle_marker_5f45cd8ae086aeae4d66c161bf8b74ce.bindTooltip(
-                `<div>
-                     14 Dec 02:19 WIB · Medium confidence
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-            var circle_marker_fa2a7db75d5d49f4da9e8b186e4e849d = L.circleMarker(
+            var circle_marker_5650b0ca8e1fc9c245f961402d052660 = L.circleMarker(
                 [1.67384, 101.47335],
                 {"bubblingMouseEvents": true, "color": "#ff9f0a", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff9f0a", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 1}
-            ).addTo(marker_cluster_c986d7342ea2fcdb797d2103a879a213);
+            ).addTo(marker_cluster_a3a4f888d3fb5229bd79a13bfadf4d2b);
         
     
-        var popup_e4e0f3e7719edf9fa953461cb93036f9 = L.popup({
+        var popup_a8af6d678a89b3b59e07261c24a57b33 = L.popup({
   "maxWidth": 280,
 });
 
         
             
-                var html_3f1f2a678fd6d1145321f0f31d7372b2 = $(`<div id="html_3f1f2a678fd6d1145321f0f31d7372b2" style="width: 100.0%; height: 100.0%;"><div style='font:13px system-ui,sans-serif;line-height:1.5'><b>Hotspot</b><br>Location: 1.67384, 101.47335<br>Detected: 14 Dec 2026, 13:20 WIB (UTC+7)<br>Confidence: Medium<br>Fire intensity (MW): 4.6<br><a href="https://www.google.com/maps/search/?api=1&query=1.67384,101.47335" target="_blank" rel="noopener">Open in Google Maps</a></div></div>`)[0];
-                popup_e4e0f3e7719edf9fa953461cb93036f9.setContent(html_3f1f2a678fd6d1145321f0f31d7372b2);
+                var html_ed2134f12f8f8c909142120fb6079f7a = $(`<div id="html_ed2134f12f8f8c909142120fb6079f7a" style="width: 100.0%; height: 100.0%;"><div style='font:13px system-ui,sans-serif;line-height:1.5'><b>Hotspot</b><br>Location: 1.67384, 101.47335<br>Detected: 14 Dec 2026, 13:20 WIB (UTC+7)<br>Confidence: Medium<br>Fire intensity (MW): 4.6<br><a href="https://www.google.com/maps/search/?api=1&query=1.67384,101.47335" target="_blank" rel="noopener">Open in Google Maps</a></div></div>`)[0];
+                popup_a8af6d678a89b3b59e07261c24a57b33.setContent(html_ed2134f12f8f8c909142120fb6079f7a);
             
         
 
-        circle_marker_fa2a7db75d5d49f4da9e8b186e4e849d.bindPopup(popup_e4e0f3e7719edf9fa953461cb93036f9)
+        circle_marker_5650b0ca8e1fc9c245f961402d052660.bindPopup(popup_a8af6d678a89b3b59e07261c24a57b33)
         ;
 
         
     
     
-            circle_marker_fa2a7db75d5d49f4da9e8b186e4e849d.bindTooltip(
+            circle_marker_5650b0ca8e1fc9c245f961402d052660.bindTooltip(
                 `<div>
                      14 Dec 13:20 WIB · Medium confidence
                  </div>`,
@@ -800,30 +437,30 @@
             );
         
     
-            var circle_marker_b27d523945d453047be2d7ec14ddfdbd = L.circleMarker(
+            var circle_marker_3d41710e79bf54d040e2ffa51d6a6372 = L.circleMarker(
                 [2.30806, 103.95142],
                 {"bubblingMouseEvents": true, "color": "#ff9f0a", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff9f0a", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 1}
-            ).addTo(marker_cluster_c986d7342ea2fcdb797d2103a879a213);
+            ).addTo(marker_cluster_a3a4f888d3fb5229bd79a13bfadf4d2b);
         
     
-        var popup_c40284203f017a252f7c9c4f2012db08 = L.popup({
+        var popup_6fdbda72099d8a7ff90cc18c16887935 = L.popup({
   "maxWidth": 280,
 });
 
         
             
-                var html_a0dceedc21ef1a378a03caa12e288aef = $(`<div id="html_a0dceedc21ef1a378a03caa12e288aef" style="width: 100.0%; height: 100.0%;"><div style='font:13px system-ui,sans-serif;line-height:1.5'><b>Hotspot</b><br>Location: 2.30806, 103.95142<br>Detected: 14 Dec 2026, 13:20 WIB (UTC+7)<br>Confidence: Medium<br>Fire intensity (MW): 3.3<br><a href="https://www.google.com/maps/search/?api=1&query=2.30806,103.95142" target="_blank" rel="noopener">Open in Google Maps</a></div></div>`)[0];
-                popup_c40284203f017a252f7c9c4f2012db08.setContent(html_a0dceedc21ef1a378a03caa12e288aef);
+                var html_4b8c28b3b572eddee01f59e6447eea27 = $(`<div id="html_4b8c28b3b572eddee01f59e6447eea27" style="width: 100.0%; height: 100.0%;"><div style='font:13px system-ui,sans-serif;line-height:1.5'><b>Hotspot</b><br>Location: 2.30806, 103.95142<br>Detected: 14 Dec 2026, 13:20 WIB (UTC+7)<br>Confidence: Medium<br>Fire intensity (MW): 3.3<br><a href="https://www.google.com/maps/search/?api=1&query=2.30806,103.95142" target="_blank" rel="noopener">Open in Google Maps</a></div></div>`)[0];
+                popup_6fdbda72099d8a7ff90cc18c16887935.setContent(html_4b8c28b3b572eddee01f59e6447eea27);
             
         
 
-        circle_marker_b27d523945d453047be2d7ec14ddfdbd.bindPopup(popup_c40284203f017a252f7c9c4f2012db08)
+        circle_marker_3d41710e79bf54d040e2ffa51d6a6372.bindPopup(popup_6fdbda72099d8a7ff90cc18c16887935)
         ;
 
         
     
     
-            circle_marker_b27d523945d453047be2d7ec14ddfdbd.bindTooltip(
+            circle_marker_3d41710e79bf54d040e2ffa51d6a6372.bindTooltip(
                 `<div>
                      14 Dec 13:20 WIB · Medium confidence
                  </div>`,
@@ -833,63 +470,30 @@
             );
         
     
-            var circle_marker_29ea547bdc3716dcf575fbbce4553222 = L.circleMarker(
-                [2.74158, 102.39173],
-                {"bubblingMouseEvents": true, "color": "#ff9f0a", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff9f0a", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 1}
-            ).addTo(marker_cluster_c986d7342ea2fcdb797d2103a879a213);
-        
-    
-        var popup_5ee6615446a4a236cc145906d3531697 = L.popup({
-  "maxWidth": 280,
-});
-
-        
-            
-                var html_2c3daeafed0ab571f14f6bff3b634e05 = $(`<div id="html_2c3daeafed0ab571f14f6bff3b634e05" style="width: 100.0%; height: 100.0%;"><div style='font:13px system-ui,sans-serif;line-height:1.5'><b>Hotspot</b><br>Location: 2.74158, 102.39173<br>Detected: 15 Dec 2026, 01:17 WIB (UTC+7)<br>Confidence: Medium<br>Fire intensity (MW): 1.7<br><a href="https://www.google.com/maps/search/?api=1&query=2.74158,102.39173" target="_blank" rel="noopener">Open in Google Maps</a></div></div>`)[0];
-                popup_5ee6615446a4a236cc145906d3531697.setContent(html_2c3daeafed0ab571f14f6bff3b634e05);
-            
-        
-
-        circle_marker_29ea547bdc3716dcf575fbbce4553222.bindPopup(popup_5ee6615446a4a236cc145906d3531697)
-        ;
-
-        
-    
-    
-            circle_marker_29ea547bdc3716dcf575fbbce4553222.bindTooltip(
-                `<div>
-                     15 Dec 01:17 WIB · Medium confidence
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-            var circle_marker_3390be92314c10e2b6d1b5a74fb67ee9 = L.circleMarker(
+            var circle_marker_fa60835faf32229fe92359c85a4a37b9 = L.circleMarker(
                 [1.68193, 100.80522],
                 {"bubblingMouseEvents": true, "color": "#ff9f0a", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff9f0a", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 1}
-            ).addTo(marker_cluster_c986d7342ea2fcdb797d2103a879a213);
+            ).addTo(marker_cluster_a3a4f888d3fb5229bd79a13bfadf4d2b);
         
     
-        var popup_23f53e81ace3a0d92e569d9c7f77f7c8 = L.popup({
+        var popup_4c08485d8b35d54bbb7b62ac12698807 = L.popup({
   "maxWidth": 280,
 });
 
         
             
-                var html_7c5e3dff56628a4b93ad639ebb616536 = $(`<div id="html_7c5e3dff56628a4b93ad639ebb616536" style="width: 100.0%; height: 100.0%;"><div style='font:13px system-ui,sans-serif;line-height:1.5'><b>Hotspot</b><br>Location: 1.68193, 100.80522<br>Detected: 15 Dec 2026, 01:17 WIB (UTC+7)<br>Confidence: Medium<br>Fire intensity (MW): 0.4<br><a href="https://www.google.com/maps/search/?api=1&query=1.68193,100.80522" target="_blank" rel="noopener">Open in Google Maps</a></div></div>`)[0];
-                popup_23f53e81ace3a0d92e569d9c7f77f7c8.setContent(html_7c5e3dff56628a4b93ad639ebb616536);
+                var html_b8cb840ddcfb0b7a573885c1d1aebf59 = $(`<div id="html_b8cb840ddcfb0b7a573885c1d1aebf59" style="width: 100.0%; height: 100.0%;"><div style='font:13px system-ui,sans-serif;line-height:1.5'><b>Hotspot</b><br>Location: 1.68193, 100.80522<br>Detected: 15 Dec 2026, 01:17 WIB (UTC+7)<br>Confidence: Medium<br>Fire intensity (MW): 0.4<br><a href="https://www.google.com/maps/search/?api=1&query=1.68193,100.80522" target="_blank" rel="noopener">Open in Google Maps</a></div></div>`)[0];
+                popup_4c08485d8b35d54bbb7b62ac12698807.setContent(html_b8cb840ddcfb0b7a573885c1d1aebf59);
             
         
 
-        circle_marker_3390be92314c10e2b6d1b5a74fb67ee9.bindPopup(popup_23f53e81ace3a0d92e569d9c7f77f7c8)
+        circle_marker_fa60835faf32229fe92359c85a4a37b9.bindPopup(popup_4c08485d8b35d54bbb7b62ac12698807)
         ;
 
         
     
     
-            circle_marker_3390be92314c10e2b6d1b5a74fb67ee9.bindTooltip(
+            circle_marker_fa60835faf32229fe92359c85a4a37b9.bindTooltip(
                 `<div>
                      15 Dec 01:17 WIB · Medium confidence
                  </div>`,
@@ -899,30 +503,63 @@
             );
         
     
-            var circle_marker_32ccef1ded3925edc251c06e13d64ffc = L.circleMarker(
+            var circle_marker_5a6fd0b88b391e338a8cd44e8bf39fa4 = L.circleMarker(
+                [2.74158, 102.39173],
+                {"bubblingMouseEvents": true, "color": "#ff9f0a", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff9f0a", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_a3a4f888d3fb5229bd79a13bfadf4d2b);
+        
+    
+        var popup_e6f53808dd7ebd03ba0eaabdd40364a3 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_1729f954b2676eca91df6021cee46703 = $(`<div id="html_1729f954b2676eca91df6021cee46703" style="width: 100.0%; height: 100.0%;"><div style='font:13px system-ui,sans-serif;line-height:1.5'><b>Hotspot</b><br>Location: 2.74158, 102.39173<br>Detected: 15 Dec 2026, 01:17 WIB (UTC+7)<br>Confidence: Medium<br>Fire intensity (MW): 1.7<br><a href="https://www.google.com/maps/search/?api=1&query=2.74158,102.39173" target="_blank" rel="noopener">Open in Google Maps</a></div></div>`)[0];
+                popup_e6f53808dd7ebd03ba0eaabdd40364a3.setContent(html_1729f954b2676eca91df6021cee46703);
+            
+        
+
+        circle_marker_5a6fd0b88b391e338a8cd44e8bf39fa4.bindPopup(popup_e6f53808dd7ebd03ba0eaabdd40364a3)
+        ;
+
+        
+    
+    
+            circle_marker_5a6fd0b88b391e338a8cd44e8bf39fa4.bindTooltip(
+                `<div>
+                     15 Dec 01:17 WIB · Medium confidence
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_50c327a5fe09356da1a90f72a31206a2 = L.circleMarker(
                 [2.26321, 102.12745],
                 {"bubblingMouseEvents": true, "color": "#ff9f0a", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff9f0a", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 1}
-            ).addTo(marker_cluster_c986d7342ea2fcdb797d2103a879a213);
+            ).addTo(marker_cluster_a3a4f888d3fb5229bd79a13bfadf4d2b);
         
     
-        var popup_21a89bddf560897c2454d1e7a0b59cde = L.popup({
+        var popup_b0089c2e934295cfab88654d6acbad05 = L.popup({
   "maxWidth": 280,
 });
 
         
             
-                var html_af4ac59d0c4146b8df11249ef28783ed = $(`<div id="html_af4ac59d0c4146b8df11249ef28783ed" style="width: 100.0%; height: 100.0%;"><div style='font:13px system-ui,sans-serif;line-height:1.5'><b>Hotspot</b><br>Location: 2.26321, 102.12745<br>Detected: 15 Dec 2026, 01:57 WIB (UTC+7)<br>Confidence: Medium<br>Fire intensity (MW): 2.9<br><a href="https://www.google.com/maps/search/?api=1&query=2.26321,102.12745" target="_blank" rel="noopener">Open in Google Maps</a></div></div>`)[0];
-                popup_21a89bddf560897c2454d1e7a0b59cde.setContent(html_af4ac59d0c4146b8df11249ef28783ed);
+                var html_dfd1639b32a79dbef952217e98caf18f = $(`<div id="html_dfd1639b32a79dbef952217e98caf18f" style="width: 100.0%; height: 100.0%;"><div style='font:13px system-ui,sans-serif;line-height:1.5'><b>Hotspot</b><br>Location: 2.26321, 102.12745<br>Detected: 15 Dec 2026, 01:57 WIB (UTC+7)<br>Confidence: Medium<br>Fire intensity (MW): 2.9<br><a href="https://www.google.com/maps/search/?api=1&query=2.26321,102.12745" target="_blank" rel="noopener">Open in Google Maps</a></div></div>`)[0];
+                popup_b0089c2e934295cfab88654d6acbad05.setContent(html_dfd1639b32a79dbef952217e98caf18f);
             
         
 
-        circle_marker_32ccef1ded3925edc251c06e13d64ffc.bindPopup(popup_21a89bddf560897c2454d1e7a0b59cde)
+        circle_marker_50c327a5fe09356da1a90f72a31206a2.bindPopup(popup_b0089c2e934295cfab88654d6acbad05)
         ;
 
         
     
     
-            circle_marker_32ccef1ded3925edc251c06e13d64ffc.bindTooltip(
+            circle_marker_50c327a5fe09356da1a90f72a31206a2.bindTooltip(
                 `<div>
                      15 Dec 01:57 WIB · Medium confidence
                  </div>`,
@@ -932,30 +569,30 @@
             );
         
     
-            var circle_marker_d28cc563a4c6b562a6e544bd39a8c4c0 = L.circleMarker(
+            var circle_marker_019854f5c15546b08c5ee648562f87c6 = L.circleMarker(
                 [2.26604, 102.12666],
                 {"bubblingMouseEvents": true, "color": "#ff9f0a", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff9f0a", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 1}
-            ).addTo(marker_cluster_c986d7342ea2fcdb797d2103a879a213);
+            ).addTo(marker_cluster_a3a4f888d3fb5229bd79a13bfadf4d2b);
         
     
-        var popup_b8ce3e3722ab04c35b91ca677e163f08 = L.popup({
+        var popup_340773839f608a912d02ef9ae0c3ba9e = L.popup({
   "maxWidth": 280,
 });
 
         
             
-                var html_3390ef0313ed0ab2d83656c3c0691f20 = $(`<div id="html_3390ef0313ed0ab2d83656c3c0691f20" style="width: 100.0%; height: 100.0%;"><div style='font:13px system-ui,sans-serif;line-height:1.5'><b>Hotspot</b><br>Location: 2.26604, 102.12666<br>Detected: 15 Dec 2026, 01:57 WIB (UTC+7)<br>Confidence: Medium<br>Fire intensity (MW): 3.9<br><a href="https://www.google.com/maps/search/?api=1&query=2.26604,102.12666" target="_blank" rel="noopener">Open in Google Maps</a></div></div>`)[0];
-                popup_b8ce3e3722ab04c35b91ca677e163f08.setContent(html_3390ef0313ed0ab2d83656c3c0691f20);
+                var html_d555722b68ed802d9994a816914fbb66 = $(`<div id="html_d555722b68ed802d9994a816914fbb66" style="width: 100.0%; height: 100.0%;"><div style='font:13px system-ui,sans-serif;line-height:1.5'><b>Hotspot</b><br>Location: 2.26604, 102.12666<br>Detected: 15 Dec 2026, 01:57 WIB (UTC+7)<br>Confidence: Medium<br>Fire intensity (MW): 3.9<br><a href="https://www.google.com/maps/search/?api=1&query=2.26604,102.12666" target="_blank" rel="noopener">Open in Google Maps</a></div></div>`)[0];
+                popup_340773839f608a912d02ef9ae0c3ba9e.setContent(html_d555722b68ed802d9994a816914fbb66);
             
         
 
-        circle_marker_d28cc563a4c6b562a6e544bd39a8c4c0.bindPopup(popup_b8ce3e3722ab04c35b91ca677e163f08)
+        circle_marker_019854f5c15546b08c5ee648562f87c6.bindPopup(popup_340773839f608a912d02ef9ae0c3ba9e)
         ;
 
         
     
     
-            circle_marker_d28cc563a4c6b562a6e544bd39a8c4c0.bindTooltip(
+            circle_marker_019854f5c15546b08c5ee648562f87c6.bindTooltip(
                 `<div>
                      15 Dec 01:57 WIB · Medium confidence
                  </div>`,
@@ -965,30 +602,30 @@
             );
         
     
-            var circle_marker_ee17d8da0b0086549d4a89e4987ecb10 = L.circleMarker(
+            var circle_marker_115c4fe8753ad56b084637fec840e7a4 = L.circleMarker(
                 [1.67276, 101.47609],
                 {"bubblingMouseEvents": true, "color": "#ff9f0a", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff9f0a", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 1}
-            ).addTo(marker_cluster_c986d7342ea2fcdb797d2103a879a213);
+            ).addTo(marker_cluster_a3a4f888d3fb5229bd79a13bfadf4d2b);
         
     
-        var popup_4b291f09d460dce3edc3ec7d790d4d83 = L.popup({
+        var popup_27c8ff32883aa4d8f7a9e1646a97d29c = L.popup({
   "maxWidth": 280,
 });
 
         
             
-                var html_e2074a7bbc78beda5a547e887c0c72a7 = $(`<div id="html_e2074a7bbc78beda5a547e887c0c72a7" style="width: 100.0%; height: 100.0%;"><div style='font:13px system-ui,sans-serif;line-height:1.5'><b>Hotspot</b><br>Location: 1.67276, 101.47609<br>Detected: 15 Dec 2026, 02:00 WIB (UTC+7)<br>Confidence: Medium<br>Fire intensity (MW): 0.9<br><a href="https://www.google.com/maps/search/?api=1&query=1.67276,101.47609" target="_blank" rel="noopener">Open in Google Maps</a></div></div>`)[0];
-                popup_4b291f09d460dce3edc3ec7d790d4d83.setContent(html_e2074a7bbc78beda5a547e887c0c72a7);
+                var html_fbe83cc45bcd1c3257bf448f86194ba8 = $(`<div id="html_fbe83cc45bcd1c3257bf448f86194ba8" style="width: 100.0%; height: 100.0%;"><div style='font:13px system-ui,sans-serif;line-height:1.5'><b>Hotspot</b><br>Location: 1.67276, 101.47609<br>Detected: 15 Dec 2026, 02:00 WIB (UTC+7)<br>Confidence: Medium<br>Fire intensity (MW): 0.9<br><a href="https://www.google.com/maps/search/?api=1&query=1.67276,101.47609" target="_blank" rel="noopener">Open in Google Maps</a></div></div>`)[0];
+                popup_27c8ff32883aa4d8f7a9e1646a97d29c.setContent(html_fbe83cc45bcd1c3257bf448f86194ba8);
             
         
 
-        circle_marker_ee17d8da0b0086549d4a89e4987ecb10.bindPopup(popup_4b291f09d460dce3edc3ec7d790d4d83)
+        circle_marker_115c4fe8753ad56b084637fec840e7a4.bindPopup(popup_27c8ff32883aa4d8f7a9e1646a97d29c)
         ;
 
         
     
     
-            circle_marker_ee17d8da0b0086549d4a89e4987ecb10.bindTooltip(
+            circle_marker_115c4fe8753ad56b084637fec840e7a4.bindTooltip(
                 `<div>
                      15 Dec 02:00 WIB · Medium confidence
                  </div>`,
@@ -998,30 +635,30 @@
             );
         
     
-            var circle_marker_ffb557124008c760a1e09cb4039f1744 = L.circleMarker(
+            var circle_marker_ba4ae610897a28f14a37334eb02aea3e = L.circleMarker(
                 [-1.02191, 103.35976],
                 {"bubblingMouseEvents": true, "color": "#ff9f0a", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff9f0a", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 1}
-            ).addTo(marker_cluster_c986d7342ea2fcdb797d2103a879a213);
+            ).addTo(marker_cluster_a3a4f888d3fb5229bd79a13bfadf4d2b);
         
     
-        var popup_0b5f2db22941938bb2e178a0f8a789fb = L.popup({
+        var popup_41537573b731e81089b6d77b90c3a9a6 = L.popup({
   "maxWidth": 280,
 });
 
         
             
-                var html_195e81fab5d6871f71916c5a00ffda84 = $(`<div id="html_195e81fab5d6871f71916c5a00ffda84" style="width: 100.0%; height: 100.0%;"><div style='font:13px system-ui,sans-serif;line-height:1.5'><b>Hotspot</b><br>Location: -1.02191, 103.35976<br>Detected: 16 Dec 2026, 00:58 WIB (UTC+7)<br>Confidence: Medium<br>Fire intensity (MW): 0.4<br><a href="https://www.google.com/maps/search/?api=1&query=-1.02191,103.35976" target="_blank" rel="noopener">Open in Google Maps</a></div></div>`)[0];
-                popup_0b5f2db22941938bb2e178a0f8a789fb.setContent(html_195e81fab5d6871f71916c5a00ffda84);
+                var html_fb930855bc8e12e88d2ba40b86b43d2f = $(`<div id="html_fb930855bc8e12e88d2ba40b86b43d2f" style="width: 100.0%; height: 100.0%;"><div style='font:13px system-ui,sans-serif;line-height:1.5'><b>Hotspot</b><br>Location: -1.02191, 103.35976<br>Detected: 16 Dec 2026, 00:58 WIB (UTC+7)<br>Confidence: Medium<br>Fire intensity (MW): 0.4<br><a href="https://www.google.com/maps/search/?api=1&query=-1.02191,103.35976" target="_blank" rel="noopener">Open in Google Maps</a></div></div>`)[0];
+                popup_41537573b731e81089b6d77b90c3a9a6.setContent(html_fb930855bc8e12e88d2ba40b86b43d2f);
             
         
 
-        circle_marker_ffb557124008c760a1e09cb4039f1744.bindPopup(popup_0b5f2db22941938bb2e178a0f8a789fb)
+        circle_marker_ba4ae610897a28f14a37334eb02aea3e.bindPopup(popup_41537573b731e81089b6d77b90c3a9a6)
         ;
 
         
     
     
-            circle_marker_ffb557124008c760a1e09cb4039f1744.bindTooltip(
+            circle_marker_ba4ae610897a28f14a37334eb02aea3e.bindTooltip(
                 `<div>
                      16 Dec 00:58 WIB · Medium confidence
                  </div>`,
@@ -1031,63 +668,30 @@
             );
         
     
-            var circle_marker_b40a017d8dfa787c953519ccf526be49 = L.circleMarker(
-                [1.37198, 101.22604],
-                {"bubblingMouseEvents": true, "color": "#ff9f0a", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff9f0a", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 1}
-            ).addTo(marker_cluster_c986d7342ea2fcdb797d2103a879a213);
-        
-    
-        var popup_36c53db52b86b09383fff688d2ce05c6 = L.popup({
-  "maxWidth": 280,
-});
-
-        
-            
-                var html_771c44e6b2270b9b7fa32e9c42f4c1b1 = $(`<div id="html_771c44e6b2270b9b7fa32e9c42f4c1b1" style="width: 100.0%; height: 100.0%;"><div style='font:13px system-ui,sans-serif;line-height:1.5'><b>Hotspot</b><br>Location: 1.37198, 101.22604<br>Detected: 16 Dec 2026, 01:40 WIB (UTC+7)<br>Confidence: Medium<br>Fire intensity (MW): 0.5<br><a href="https://www.google.com/maps/search/?api=1&query=1.37198,101.22604" target="_blank" rel="noopener">Open in Google Maps</a></div></div>`)[0];
-                popup_36c53db52b86b09383fff688d2ce05c6.setContent(html_771c44e6b2270b9b7fa32e9c42f4c1b1);
-            
-        
-
-        circle_marker_b40a017d8dfa787c953519ccf526be49.bindPopup(popup_36c53db52b86b09383fff688d2ce05c6)
-        ;
-
-        
-    
-    
-            circle_marker_b40a017d8dfa787c953519ccf526be49.bindTooltip(
-                `<div>
-                     16 Dec 01:40 WIB · Medium confidence
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-            var circle_marker_7132041130a06364f96ac84811a9cac4 = L.circleMarker(
+            var circle_marker_5e69be447c998f9bb9430270ac6a4c68 = L.circleMarker(
                 [-1.14748, 101.74068],
                 {"bubblingMouseEvents": true, "color": "#ff9f0a", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff9f0a", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 1}
-            ).addTo(marker_cluster_c986d7342ea2fcdb797d2103a879a213);
+            ).addTo(marker_cluster_a3a4f888d3fb5229bd79a13bfadf4d2b);
         
     
-        var popup_4211128858c522d0b68502f0a50dce20 = L.popup({
+        var popup_e59c62a000879a6108cbc1068224f2fe = L.popup({
   "maxWidth": 280,
 });
 
         
             
-                var html_5ad79b8d172429596a6eeffe034b420e = $(`<div id="html_5ad79b8d172429596a6eeffe034b420e" style="width: 100.0%; height: 100.0%;"><div style='font:13px system-ui,sans-serif;line-height:1.5'><b>Hotspot</b><br>Location: -1.14748, 101.74068<br>Detected: 16 Dec 2026, 01:40 WIB (UTC+7)<br>Confidence: Medium<br>Fire intensity (MW): 1.2<br><a href="https://www.google.com/maps/search/?api=1&query=-1.14748,101.74068" target="_blank" rel="noopener">Open in Google Maps</a></div></div>`)[0];
-                popup_4211128858c522d0b68502f0a50dce20.setContent(html_5ad79b8d172429596a6eeffe034b420e);
+                var html_246a7479d340734fff7b09707c292fe6 = $(`<div id="html_246a7479d340734fff7b09707c292fe6" style="width: 100.0%; height: 100.0%;"><div style='font:13px system-ui,sans-serif;line-height:1.5'><b>Hotspot</b><br>Location: -1.14748, 101.74068<br>Detected: 16 Dec 2026, 01:40 WIB (UTC+7)<br>Confidence: Medium<br>Fire intensity (MW): 1.2<br><a href="https://www.google.com/maps/search/?api=1&query=-1.14748,101.74068" target="_blank" rel="noopener">Open in Google Maps</a></div></div>`)[0];
+                popup_e59c62a000879a6108cbc1068224f2fe.setContent(html_246a7479d340734fff7b09707c292fe6);
             
         
 
-        circle_marker_7132041130a06364f96ac84811a9cac4.bindPopup(popup_4211128858c522d0b68502f0a50dce20)
+        circle_marker_5e69be447c998f9bb9430270ac6a4c68.bindPopup(popup_e59c62a000879a6108cbc1068224f2fe)
         ;
 
         
     
     
-            circle_marker_7132041130a06364f96ac84811a9cac4.bindTooltip(
+            circle_marker_5e69be447c998f9bb9430270ac6a4c68.bindTooltip(
                 `<div>
                      16 Dec 01:40 WIB · Medium confidence
                  </div>`,
@@ -1097,30 +701,30 @@
             );
         
     
-            var circle_marker_fc061eaa052217a1461a4f8e546dcb8d = L.circleMarker(
+            var circle_marker_63e5423dddc92b764613244b36bf28f7 = L.circleMarker(
                 [-1.02374, 103.36051],
                 {"bubblingMouseEvents": true, "color": "#ff9f0a", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff9f0a", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 1}
-            ).addTo(marker_cluster_c986d7342ea2fcdb797d2103a879a213);
+            ).addTo(marker_cluster_a3a4f888d3fb5229bd79a13bfadf4d2b);
         
     
-        var popup_bb0635cc0d290ca3777ed7b5a8bc7abb = L.popup({
+        var popup_765e7fd137c3cbef9c79aca9a7c5f565 = L.popup({
   "maxWidth": 280,
 });
 
         
             
-                var html_6a5bdad5bdcb2b78c87edca15284a00c = $(`<div id="html_6a5bdad5bdcb2b78c87edca15284a00c" style="width: 100.0%; height: 100.0%;"><div style='font:13px system-ui,sans-serif;line-height:1.5'><b>Hotspot</b><br>Location: -1.02374, 103.36051<br>Detected: 16 Dec 2026, 01:40 WIB (UTC+7)<br>Confidence: Medium<br>Fire intensity (MW): 1.0<br><a href="https://www.google.com/maps/search/?api=1&query=-1.02374,103.36051" target="_blank" rel="noopener">Open in Google Maps</a></div></div>`)[0];
-                popup_bb0635cc0d290ca3777ed7b5a8bc7abb.setContent(html_6a5bdad5bdcb2b78c87edca15284a00c);
+                var html_52ac52443ef32f21bedcd0a3e5cdec28 = $(`<div id="html_52ac52443ef32f21bedcd0a3e5cdec28" style="width: 100.0%; height: 100.0%;"><div style='font:13px system-ui,sans-serif;line-height:1.5'><b>Hotspot</b><br>Location: -1.02374, 103.36051<br>Detected: 16 Dec 2026, 01:40 WIB (UTC+7)<br>Confidence: Medium<br>Fire intensity (MW): 1.0<br><a href="https://www.google.com/maps/search/?api=1&query=-1.02374,103.36051" target="_blank" rel="noopener">Open in Google Maps</a></div></div>`)[0];
+                popup_765e7fd137c3cbef9c79aca9a7c5f565.setContent(html_52ac52443ef32f21bedcd0a3e5cdec28);
             
         
 
-        circle_marker_fc061eaa052217a1461a4f8e546dcb8d.bindPopup(popup_bb0635cc0d290ca3777ed7b5a8bc7abb)
+        circle_marker_63e5423dddc92b764613244b36bf28f7.bindPopup(popup_765e7fd137c3cbef9c79aca9a7c5f565)
         ;
 
         
     
     
-            circle_marker_fc061eaa052217a1461a4f8e546dcb8d.bindTooltip(
+            circle_marker_63e5423dddc92b764613244b36bf28f7.bindTooltip(
                 `<div>
                      16 Dec 01:40 WIB · Medium confidence
                  </div>`,
@@ -1130,30 +734,30 @@
             );
         
     
-            var circle_marker_54b9239f791457f5a755dce2472155af = L.circleMarker(
+            var circle_marker_b76826c46cc946fcaa5c489dd15c5ace = L.circleMarker(
                 [0.84619, 101.39264],
                 {"bubblingMouseEvents": true, "color": "#ff9f0a", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff9f0a", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 1}
-            ).addTo(marker_cluster_c986d7342ea2fcdb797d2103a879a213);
+            ).addTo(marker_cluster_a3a4f888d3fb5229bd79a13bfadf4d2b);
         
     
-        var popup_aff825346749558e1dc0732898587255 = L.popup({
+        var popup_1789652470b7a8a438425120e686dc5a = L.popup({
   "maxWidth": 280,
 });
 
         
             
-                var html_0d386cb47dcd823e3c3478829f4b2bd8 = $(`<div id="html_0d386cb47dcd823e3c3478829f4b2bd8" style="width: 100.0%; height: 100.0%;"><div style='font:13px system-ui,sans-serif;line-height:1.5'><b>Hotspot</b><br>Location: 0.84619, 101.39264<br>Detected: 16 Dec 2026, 01:40 WIB (UTC+7)<br>Confidence: Medium<br>Fire intensity (MW): 0.8<br><a href="https://www.google.com/maps/search/?api=1&query=0.84619,101.39264" target="_blank" rel="noopener">Open in Google Maps</a></div></div>`)[0];
-                popup_aff825346749558e1dc0732898587255.setContent(html_0d386cb47dcd823e3c3478829f4b2bd8);
+                var html_6a6794bcb2830d17ef831820f3f404a0 = $(`<div id="html_6a6794bcb2830d17ef831820f3f404a0" style="width: 100.0%; height: 100.0%;"><div style='font:13px system-ui,sans-serif;line-height:1.5'><b>Hotspot</b><br>Location: 0.84619, 101.39264<br>Detected: 16 Dec 2026, 01:40 WIB (UTC+7)<br>Confidence: Medium<br>Fire intensity (MW): 0.8<br><a href="https://www.google.com/maps/search/?api=1&query=0.84619,101.39264" target="_blank" rel="noopener">Open in Google Maps</a></div></div>`)[0];
+                popup_1789652470b7a8a438425120e686dc5a.setContent(html_6a6794bcb2830d17ef831820f3f404a0);
             
         
 
-        circle_marker_54b9239f791457f5a755dce2472155af.bindPopup(popup_aff825346749558e1dc0732898587255)
+        circle_marker_b76826c46cc946fcaa5c489dd15c5ace.bindPopup(popup_1789652470b7a8a438425120e686dc5a)
         ;
 
         
     
     
-            circle_marker_54b9239f791457f5a755dce2472155af.bindTooltip(
+            circle_marker_b76826c46cc946fcaa5c489dd15c5ace.bindTooltip(
                 `<div>
                      16 Dec 01:40 WIB · Medium confidence
                  </div>`,
@@ -1163,30 +767,63 @@
             );
         
     
-            var circle_marker_d0de3b77f1fb22111a7c641b6ec1faad = L.circleMarker(
-                [2.73889, 102.39249],
+            var circle_marker_4e09cecf7308cb8091ede91f03eb2faa = L.circleMarker(
+                [1.37198, 101.22604],
                 {"bubblingMouseEvents": true, "color": "#ff9f0a", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff9f0a", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 1}
-            ).addTo(marker_cluster_c986d7342ea2fcdb797d2103a879a213);
+            ).addTo(marker_cluster_a3a4f888d3fb5229bd79a13bfadf4d2b);
         
     
-        var popup_afa6615173a70182b5613c6e647484e1 = L.popup({
+        var popup_ce33ae74cf663288e803c368f19ba85a = L.popup({
   "maxWidth": 280,
 });
 
         
             
-                var html_c6f308b647e35e980292f93464b0c8c8 = $(`<div id="html_c6f308b647e35e980292f93464b0c8c8" style="width: 100.0%; height: 100.0%;"><div style='font:13px system-ui,sans-serif;line-height:1.5'><b>Hotspot</b><br>Location: 2.73889, 102.39249<br>Detected: 17 Dec 2026, 01:21 WIB (UTC+7)<br>Confidence: Medium<br>Fire intensity (MW): 1.5<br><a href="https://www.google.com/maps/search/?api=1&query=2.73889,102.39249" target="_blank" rel="noopener">Open in Google Maps</a></div></div>`)[0];
-                popup_afa6615173a70182b5613c6e647484e1.setContent(html_c6f308b647e35e980292f93464b0c8c8);
+                var html_50ca26df128e9acbd2411c9103d484f8 = $(`<div id="html_50ca26df128e9acbd2411c9103d484f8" style="width: 100.0%; height: 100.0%;"><div style='font:13px system-ui,sans-serif;line-height:1.5'><b>Hotspot</b><br>Location: 1.37198, 101.22604<br>Detected: 16 Dec 2026, 01:40 WIB (UTC+7)<br>Confidence: Medium<br>Fire intensity (MW): 0.5<br><a href="https://www.google.com/maps/search/?api=1&query=1.37198,101.22604" target="_blank" rel="noopener">Open in Google Maps</a></div></div>`)[0];
+                popup_ce33ae74cf663288e803c368f19ba85a.setContent(html_50ca26df128e9acbd2411c9103d484f8);
             
         
 
-        circle_marker_d0de3b77f1fb22111a7c641b6ec1faad.bindPopup(popup_afa6615173a70182b5613c6e647484e1)
+        circle_marker_4e09cecf7308cb8091ede91f03eb2faa.bindPopup(popup_ce33ae74cf663288e803c368f19ba85a)
         ;
 
         
     
     
-            circle_marker_d0de3b77f1fb22111a7c641b6ec1faad.bindTooltip(
+            circle_marker_4e09cecf7308cb8091ede91f03eb2faa.bindTooltip(
+                `<div>
+                     16 Dec 01:40 WIB · Medium confidence
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c07abd32c092aefaff32542657cd25dd = L.circleMarker(
+                [2.73889, 102.39249],
+                {"bubblingMouseEvents": true, "color": "#ff9f0a", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff9f0a", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_a3a4f888d3fb5229bd79a13bfadf4d2b);
+        
+    
+        var popup_42c2df4506d6f87675388bc44fadfe1a = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_88bed3433bdc8cdfa62721141f038009 = $(`<div id="html_88bed3433bdc8cdfa62721141f038009" style="width: 100.0%; height: 100.0%;"><div style='font:13px system-ui,sans-serif;line-height:1.5'><b>Hotspot</b><br>Location: 2.73889, 102.39249<br>Detected: 17 Dec 2026, 01:21 WIB (UTC+7)<br>Confidence: Medium<br>Fire intensity (MW): 1.5<br><a href="https://www.google.com/maps/search/?api=1&query=2.73889,102.39249" target="_blank" rel="noopener">Open in Google Maps</a></div></div>`)[0];
+                popup_42c2df4506d6f87675388bc44fadfe1a.setContent(html_88bed3433bdc8cdfa62721141f038009);
+            
+        
+
+        circle_marker_c07abd32c092aefaff32542657cd25dd.bindPopup(popup_42c2df4506d6f87675388bc44fadfe1a)
+        ;
+
+        
+    
+    
+            circle_marker_c07abd32c092aefaff32542657cd25dd.bindTooltip(
                 `<div>
                      17 Dec 01:21 WIB · Medium confidence
                  </div>`,
@@ -1196,30 +833,30 @@
             );
         
     
-            var circle_marker_99a0fac8e4feda85348cb28c66b9a694 = L.circleMarker(
+            var circle_marker_82c90369e6ca761c7221bc6c91471b92 = L.circleMarker(
                 [2.73986, 102.39332],
                 {"bubblingMouseEvents": true, "color": "#ff9f0a", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff9f0a", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 1}
-            ).addTo(marker_cluster_c986d7342ea2fcdb797d2103a879a213);
+            ).addTo(marker_cluster_a3a4f888d3fb5229bd79a13bfadf4d2b);
         
     
-        var popup_1465c333ece4c33c4fd4e359f1f774c8 = L.popup({
+        var popup_1598e723b56061b76ec31d4b2879f956 = L.popup({
   "maxWidth": 280,
 });
 
         
             
-                var html_d857c0b20e2206c9793aff2a55be7abe = $(`<div id="html_d857c0b20e2206c9793aff2a55be7abe" style="width: 100.0%; height: 100.0%;"><div style='font:13px system-ui,sans-serif;line-height:1.5'><b>Hotspot</b><br>Location: 2.73986, 102.39332<br>Detected: 17 Dec 2026, 02:17 WIB (UTC+7)<br>Confidence: Medium<br>Fire intensity (MW): 0.7<br><a href="https://www.google.com/maps/search/?api=1&query=2.73986,102.39332" target="_blank" rel="noopener">Open in Google Maps</a></div></div>`)[0];
-                popup_1465c333ece4c33c4fd4e359f1f774c8.setContent(html_d857c0b20e2206c9793aff2a55be7abe);
+                var html_f6ff30293f444bc32ecb65b4bf824bb3 = $(`<div id="html_f6ff30293f444bc32ecb65b4bf824bb3" style="width: 100.0%; height: 100.0%;"><div style='font:13px system-ui,sans-serif;line-height:1.5'><b>Hotspot</b><br>Location: 2.73986, 102.39332<br>Detected: 17 Dec 2026, 02:17 WIB (UTC+7)<br>Confidence: Medium<br>Fire intensity (MW): 0.7<br><a href="https://www.google.com/maps/search/?api=1&query=2.73986,102.39332" target="_blank" rel="noopener">Open in Google Maps</a></div></div>`)[0];
+                popup_1598e723b56061b76ec31d4b2879f956.setContent(html_f6ff30293f444bc32ecb65b4bf824bb3);
             
         
 
-        circle_marker_99a0fac8e4feda85348cb28c66b9a694.bindPopup(popup_1465c333ece4c33c4fd4e359f1f774c8)
+        circle_marker_82c90369e6ca761c7221bc6c91471b92.bindPopup(popup_1598e723b56061b76ec31d4b2879f956)
         ;
 
         
     
     
-            circle_marker_99a0fac8e4feda85348cb28c66b9a694.bindTooltip(
+            circle_marker_82c90369e6ca761c7221bc6c91471b92.bindTooltip(
                 `<div>
                      17 Dec 02:17 WIB · Medium confidence
                  </div>`,
@@ -1229,18 +866,18 @@
             );
         
     
-            marker_cluster_c986d7342ea2fcdb797d2103a879a213.addTo(map_4a31dd49cdd99b438c0c65436f7c9eee);
+            marker_cluster_a3a4f888d3fb5229bd79a13bfadf4d2b.addTo(map_604a0da5a7ed6b3dc14867114f3bfd56);
         
     
-            var rectangle_6c7eb6f4846ad54750e97d4690740d81 = L.rectangle(
+            var rectangle_9fc1c601419a10192be3c34c092159e2 = L.rectangle(
                 [[2.7, 102.3], [2.8, 102.39999999999999]],
                 {"bubblingMouseEvents": true, "color": "#ff453a", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#ff453a", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2}
-            ).addTo(map_4a31dd49cdd99b438c0c65436f7c9eee);
+            ).addTo(map_604a0da5a7ed6b3dc14867114f3bfd56);
         
     
-            rectangle_6c7eb6f4846ad54750e97d4690740d81.bindTooltip(
+            rectangle_9fc1c601419a10192be3c34c092159e2.bindTooltip(
                 `<div>
-                     Area #1: 4 hotspots (0 high confidence)
+                     Area #1: 3 hotspots (0 high confidence)
                  </div>`,
                 {
   "sticky": true,
@@ -1248,15 +885,15 @@
             );
         
     
-            var rectangle_9e01d54f2ca9af6ce51958df2852971c = L.rectangle(
+            var rectangle_511e4c82a70c5c193c6060b02b2edc72 = L.rectangle(
                 [[1.5999999999999999, 101.4], [1.7, 101.5]],
                 {"bubblingMouseEvents": true, "color": "#ff453a", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#ff453a", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2}
-            ).addTo(map_4a31dd49cdd99b438c0c65436f7c9eee);
+            ).addTo(map_604a0da5a7ed6b3dc14867114f3bfd56);
         
     
-            rectangle_9e01d54f2ca9af6ce51958df2852971c.bindTooltip(
+            rectangle_511e4c82a70c5c193c6060b02b2edc72.bindTooltip(
                 `<div>
-                     Area #2: 3 hotspots (0 high confidence)
+                     Area #2: 2 hotspots (0 high confidence)
                  </div>`,
                 {
   "sticky": true,
@@ -1264,15 +901,15 @@
             );
         
     
-            var rectangle_ee05b46c1bb617bab3f01c1f99e39eb0 = L.rectangle(
+            var rectangle_53bc444c20290c1c9b4f2fc1860d4ffa = L.rectangle(
                 [[2.2, 102.10000000000001], [2.3, 102.2]],
                 {"bubblingMouseEvents": true, "color": "#ff453a", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#ff453a", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2}
-            ).addTo(map_4a31dd49cdd99b438c0c65436f7c9eee);
+            ).addTo(map_604a0da5a7ed6b3dc14867114f3bfd56);
         
     
-            rectangle_ee05b46c1bb617bab3f01c1f99e39eb0.bindTooltip(
+            rectangle_53bc444c20290c1c9b4f2fc1860d4ffa.bindTooltip(
                 `<div>
-                     Area #3: 3 hotspots (0 high confidence)
+                     Area #3: 2 hotspots (0 high confidence)
                  </div>`,
                 {
   "sticky": true,
@@ -1280,47 +917,15 @@
             );
         
     
-            var rectangle_6aff4594f263306265c39c44e41242b8 = L.rectangle(
-                [[2.5, 101.8], [2.5999999999999996, 101.89999999999999]],
-                {"bubblingMouseEvents": true, "color": "#ff453a", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#ff453a", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2}
-            ).addTo(map_4a31dd49cdd99b438c0c65436f7c9eee);
-        
-    
-            rectangle_6aff4594f263306265c39c44e41242b8.bindTooltip(
-                `<div>
-                     Area #4: 3 hotspots (0 high confidence)
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-            var rectangle_3e66cf69c13be1b9a06f678d8bab611d = L.rectangle(
-                [[0.7999999999999999, 101.3], [0.9, 101.39999999999999]],
-                {"bubblingMouseEvents": true, "color": "#ff453a", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#ff453a", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2}
-            ).addTo(map_4a31dd49cdd99b438c0c65436f7c9eee);
-        
-    
-            rectangle_3e66cf69c13be1b9a06f678d8bab611d.bindTooltip(
-                `<div>
-                     Area #5: 3 hotspots (0 high confidence)
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-            var rectangle_e595401d6369870367a411e53f00e966 = L.rectangle(
+            var rectangle_24f59893afdf03727fed8f51d4d592c8 = L.rectangle(
                 [[-1.1, 103.3], [-1.0, 103.39999999999999]],
                 {"bubblingMouseEvents": true, "color": "#ff453a", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#ff453a", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2}
-            ).addTo(map_4a31dd49cdd99b438c0c65436f7c9eee);
+            ).addTo(map_604a0da5a7ed6b3dc14867114f3bfd56);
         
     
-            rectangle_e595401d6369870367a411e53f00e966.bindTooltip(
+            rectangle_24f59893afdf03727fed8f51d4d592c8.bindTooltip(
                 `<div>
-                     Area #6: 2 hotspots (0 high confidence)
+                     Area #4: 2 hotspots (0 high confidence)
                  </div>`,
                 {
   "sticky": true,
@@ -1328,13 +933,45 @@
             );
         
     
-            var rectangle_3079282ce076dce13f3565867649d092 = L.rectangle(
-                [[-0.5, 103.10000000000001], [-0.4, 103.2]],
+            var rectangle_9a3d6f9dd3268fab11ccfb79c9157326 = L.rectangle(
+                [[2.3000000000000003, 103.9], [2.4, 104.0]],
                 {"bubblingMouseEvents": true, "color": "#ff453a", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#ff453a", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2}
-            ).addTo(map_4a31dd49cdd99b438c0c65436f7c9eee);
+            ).addTo(map_604a0da5a7ed6b3dc14867114f3bfd56);
         
     
-            rectangle_3079282ce076dce13f3565867649d092.bindTooltip(
+            rectangle_9a3d6f9dd3268fab11ccfb79c9157326.bindTooltip(
+                `<div>
+                     Area #5: 1 hotspot (0 high confidence)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_ac983c6b5461a06b616c46271d36da19 = L.rectangle(
+                [[-1.2, 101.7], [-1.0999999999999999, 101.8]],
+                {"bubblingMouseEvents": true, "color": "#ff453a", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#ff453a", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_604a0da5a7ed6b3dc14867114f3bfd56);
+        
+    
+            rectangle_ac983c6b5461a06b616c46271d36da19.bindTooltip(
+                `<div>
+                     Area #6: 1 hotspot (0 high confidence)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_f32effff1742122638ed0600e2878a23 = L.rectangle(
+                [[0.7999999999999999, 101.3], [0.9, 101.39999999999999]],
+                {"bubblingMouseEvents": true, "color": "#ff453a", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#ff453a", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_604a0da5a7ed6b3dc14867114f3bfd56);
+        
+    
+            rectangle_f32effff1742122638ed0600e2878a23.bindTooltip(
                 `<div>
                      Area #7: 1 hotspot (0 high confidence)
                  </div>`,
@@ -1344,13 +981,13 @@
             );
         
     
-            var rectangle_1c6b75738d91a8ab93e59474d3f063f8 = L.rectangle(
-                [[2.3000000000000003, 103.9], [2.4, 104.0]],
+            var rectangle_377f899c44b2d08716ea0289ee442311 = L.rectangle(
+                [[1.3, 101.2], [1.4000000000000001, 101.3]],
                 {"bubblingMouseEvents": true, "color": "#ff453a", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#ff453a", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2}
-            ).addTo(map_4a31dd49cdd99b438c0c65436f7c9eee);
+            ).addTo(map_604a0da5a7ed6b3dc14867114f3bfd56);
         
     
-            rectangle_1c6b75738d91a8ab93e59474d3f063f8.bindTooltip(
+            rectangle_377f899c44b2d08716ea0289ee442311.bindTooltip(
                 `<div>
                      Area #8: 1 hotspot (0 high confidence)
                  </div>`,
@@ -1360,13 +997,13 @@
             );
         
     
-            var rectangle_b5c2aff2ebf588ae4f8889d6131252b6 = L.rectangle(
-                [[-1.2, 101.7], [-1.0999999999999999, 101.8]],
+            var rectangle_1b0ebaac789b7355797b999dc50670c1 = L.rectangle(
+                [[1.5999999999999999, 100.8], [1.7, 100.89999999999999]],
                 {"bubblingMouseEvents": true, "color": "#ff453a", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#ff453a", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2}
-            ).addTo(map_4a31dd49cdd99b438c0c65436f7c9eee);
+            ).addTo(map_604a0da5a7ed6b3dc14867114f3bfd56);
         
     
-            rectangle_b5c2aff2ebf588ae4f8889d6131252b6.bindTooltip(
+            rectangle_1b0ebaac789b7355797b999dc50670c1.bindTooltip(
                 `<div>
                      Area #9: 1 hotspot (0 high confidence)
                  </div>`,
@@ -1376,44 +1013,28 @@
             );
         
     
-            var rectangle_770fc19f8fed0092baa8629c792f20e0 = L.rectangle(
-                [[0.4, 101.8], [0.5, 101.89999999999999]],
-                {"bubblingMouseEvents": true, "color": "#ff453a", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#ff453a", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2}
-            ).addTo(map_4a31dd49cdd99b438c0c65436f7c9eee);
-        
-    
-            rectangle_770fc19f8fed0092baa8629c792f20e0.bindTooltip(
-                `<div>
-                     Area #10: 1 hotspot (0 high confidence)
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-            var layer_control_24be0fa1fba5a49e60ab74138c5692a4_layers = {
+            var layer_control_e29f6cbe56593af746a82c93fd800825_layers = {
                 base_layers : {
-                    "Satellite imagery (Esri)" : tile_layer_6b7ce619ff4446eca8c021d05565e862,
-                    "Street map (OpenStreetMap)" : tile_layer_ad6635bbdc7c3009dc23ea5364b9184f,
-                    "Cloud-free satellite mosaic (Sentinel-2, 2023)" : tile_layer_92e1404e88c7d673ae4703c744805b3f,
-                    "NASA daily satellite image (2026-12-16)" : tile_layer_d777ace9c3218ae90e39228e9faa3665,
+                    "Satellite imagery (Esri)" : tile_layer_f64aa25b20cf99f77112b3104e545b7f,
+                    "Street map (OpenStreetMap)" : tile_layer_d381c6e50412d1971b2ca62408d5da3f,
+                    "Cloud-free satellite mosaic (Sentinel-2, 2023)" : tile_layer_6fd4170bcbc64c58beee7ffc3512d2df,
+                    "NASA daily satellite image (2026-12-16)" : tile_layer_ab529712273e031de513778b82a61433,
                 },
                 overlays :  {
-                    "Monitoring area (bounding box)" : feature_group_f23dd51ce62ee4dd3c7db6d90e69659c,
-                    "Hotspot density" : heat_map_aca0d481c03fe5e767280528fadf9811,
-                    "Hotspots" : marker_cluster_c986d7342ea2fcdb797d2103a879a213,
+                    "Monitoring area (bounding box)" : feature_group_29753aca1529d31a0cd9bb73a0c2f168,
+                    "Hotspot density" : heat_map_560e5681811eb5a98efa1370a3899e38,
+                    "Hotspots" : marker_cluster_a3a4f888d3fb5229bd79a13bfadf4d2b,
                 },
             };
-            let layer_control_24be0fa1fba5a49e60ab74138c5692a4 = L.control.layers(
-                layer_control_24be0fa1fba5a49e60ab74138c5692a4_layers.base_layers,
-                layer_control_24be0fa1fba5a49e60ab74138c5692a4_layers.overlays,
+            let layer_control_e29f6cbe56593af746a82c93fd800825 = L.control.layers(
+                layer_control_e29f6cbe56593af746a82c93fd800825_layers.base_layers,
+                layer_control_e29f6cbe56593af746a82c93fd800825_layers.overlays,
                 {
   "position": "topright",
   "collapsed": true,
   "autoZIndex": true,
 }
-            ).addTo(map_4a31dd49cdd99b438c0c65436f7c9eee);
+            ).addTo(map_604a0da5a7ed6b3dc14867114f3bfd56);
 
         
 </script>
